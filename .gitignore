@@ -1,0 +1,7 @@
+﻿.venv/
+data/
+*.db
+*.sqlite
+*.zip
+*.tsv
+__pycache__/
